@@ -1,4 +1,6 @@
 import { publishPortalEvent } from './portalEvents.js';
+export const apiOrigin = import.meta.env.VITE_API_ORIGIN || '';
+export const apiCredentials = apiOrigin ? 'include' : 'same-origin';
 let csrfToken = null;
 export const setCsrfToken = (token) => {
   csrfToken = token;
@@ -20,11 +22,11 @@ export async function api(path, { method = 'GET', body, signal, timeoutMs = 3000
   let response;
   let data;
   try {
-    response = await fetch(`/api${path}`, {
+    response = await fetch(`${apiOrigin}/api${path}`, {
       method,
       headers,
       body: body ? (multipart ? body : JSON.stringify(body)) : undefined,
-      credentials: 'same-origin',
+      credentials: apiCredentials,
       signal: requestSignal,
     });
     if (response.status !== 204)

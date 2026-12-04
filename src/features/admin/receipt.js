@@ -1,11 +1,11 @@
-import { ApiError } from '../../lib/api.js';
+import { ApiError, apiOrigin, apiCredentials } from '../../lib/api.js';
 export async function loadReceipt(orderId, signal, source = 'orders') {
   let response;
   try {
     response = await fetch(
-      `/api/${source === 'wallet' ? 'admin/wallet/topups' : 'orders'}/${encodeURIComponent(orderId)}/receipt`,
+      `${apiOrigin}/api/${source === 'wallet' ? 'admin/wallet/topups' : 'orders'}/${encodeURIComponent(orderId)}/receipt`,
       {
-        credentials: 'same-origin',
+        credentials: apiCredentials,
         signal,
         headers: { Accept: 'image/png,image/jpeg,application/pdf' },
       },
