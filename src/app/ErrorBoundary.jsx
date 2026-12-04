@@ -1,4 +1,5 @@
 import { Component } from 'react';
+import { ErrorPage } from './ErrorPage.jsx';
 export class ErrorBoundary extends Component {
   state = { failed: false };
   static getDerivedStateFromError() {
@@ -6,15 +7,7 @@ export class ErrorBoundary extends Component {
   }
   render() {
     return this.state.failed ? (
-      <main className="mx-auto max-w-lg p-10 text-center">
-        <h1 className="mb-4 text-2xl font-semibold">Something went wrong.</h1>
-        <p className="mb-6 text-muted">
-          Reload the page to restart the portal. Your saved orders are safe on the server.
-        </p>
-        <button className="link-button" onClick={() => window.location.reload()}>
-          Reload page
-        </button>
-      </main>
+      <ErrorPage message="Reload the page to restart the portal. If the problem continues, please try again later." />
     ) : (
       this.props.children
     );
