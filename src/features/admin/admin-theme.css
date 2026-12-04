@@ -1,0 +1,372 @@
+/* Shared admin presentation. Customer pages retain their own theme. */
+.admin-shell {
+  --admin-border: #a57bcc26;
+  --admin-muted: #a49ab2;
+  --admin-panel: #1b1726;
+  --admin-input: #14111d;
+  --admin-accent: #c399e9;
+  color: #ebe5f3;
+  background: radial-gradient(ellipse at 90% 0%, #6937880d, transparent 45%), #100f19;
+}
+.admin-shell .admin-sidebar {
+  background: #15121f;
+}
+.admin-shell .admin-topbar {
+  background: #15121ff2;
+}
+.admin-shell .admin-workspace {
+  background: #b08ad90b;
+  border-color: var(--admin-border);
+  border-radius: 13px;
+}
+.admin-shell .admin-nav a {
+  border-radius: 11px;
+  color: #a69bb6;
+}
+.admin-shell .admin-nav a:hover {
+  background: #a97edb0c;
+}
+.admin-shell .admin-nav a.is-active {
+  color: #e0c4f7;
+  background: linear-gradient(110deg, #8651b227, #8651b20c);
+  border-color: #b789e033;
+}
+.admin-shell .admin-nav-label {
+  color: #93829f;
+}
+.admin-shell .admin-avatar {
+  background: #a177ce1c;
+  border-color: #b98ce244;
+  color: #d7b8f2;
+}
+.admin-shell .admin-avatar[aria-current='page'] {
+  outline: 2px solid #bd8be94d;
+  outline-offset: 3px;
+}
+.admin-shell .admin-main {
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+.admin-shell .admin-page-hero,
+.admin-shell .support-page > header,
+.admin-shell .notifications-page > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 27px 28px;
+  margin-bottom: 26px;
+  border: 1px solid #9e6cce2f;
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 95% 0%, #a833bd18, transparent 55%),
+    linear-gradient(130deg, #30203eb5, #191321f5);
+}
+.admin-page-hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  min-width: 0;
+}
+.admin-page-hero-identity > div {
+  min-width: 0;
+}
+.admin-page-hero-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #d5b2ee;
+  background: linear-gradient(140deg, #8353b231, #48326450);
+  border: 1px solid #b98ce236;
+  border-radius: 16px;
+}
+.admin-shell .admin-page-hero h1,
+.admin-shell .support-page > header h1,
+.admin-shell .notifications-page > header h1 {
+  font-size: 26px;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  font-weight: 650;
+  color: #f1e8f8;
+}
+.admin-shell .admin-eyebrow,
+.admin-shell .notifications-page > header .eyebrow {
+  color: #c28cf1;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  margin-bottom: 8px;
+}
+.admin-shell .admin-page-hero-description,
+.admin-shell .support-page > header p,
+.admin-shell .notifications-page > header > div > p:last-child {
+  color: var(--admin-muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 8px;
+  max-width: 600px;
+}
+.admin-shell .admin-heading-actions {
+  flex-wrap: wrap;
+  align-items: center;
+}
+.admin-shell .admin-heading-actions > button,
+.admin-shell .admin-heading-actions > .link-button {
+  min-height: 40px;
+  border-radius: 10px;
+}
+.admin-shell .admin-panel,
+.admin-shell .admin-stat,
+.admin-shell .admin-package-card,
+.admin-shell .customer-detail-subscription,
+.admin-shell .customer-detail-stats > *,
+.admin-shell .support-list,
+.admin-shell .support-conversation,
+.admin-shell .notification-preferences,
+.admin-shell .notification-list {
+  border-color: var(--admin-border);
+  background: linear-gradient(140deg, #211b2d70, #1a1623);
+  border-radius: 17px;
+}
+.admin-shell .admin-stat {
+  padding: 23px;
+}
+.admin-shell .admin-stat > strong {
+  font-size: 30px;
+  margin-top: 23px;
+  color: #f1e8f8;
+}
+.admin-shell .admin-stat > small {
+  color: #a094ae;
+  font-size: 11px;
+}
+.admin-shell .admin-stat-icon,
+.admin-shell .payment-settings-icon,
+.admin-shell .account-icon {
+  border-radius: 11px;
+}
+.admin-shell .admin-panel-heading,
+.admin-shell .admin-customers > header {
+  padding: 23px 25px;
+  background: #b88ed705;
+}
+.admin-shell .admin-panel-heading h2 {
+  font-size: 14px;
+}
+.admin-shell .admin-panel-heading p {
+  font-size: 11px;
+  color: var(--admin-muted);
+}
+.admin-shell .admin-orders-toolbar,
+.admin-shell .admin-table-footer {
+  border-color: var(--admin-border);
+}
+.admin-shell table {
+  font-size: 12px;
+}
+.admin-shell table th {
+  color: #b3a4c2;
+  background: #b888da06;
+  border-color: var(--admin-border);
+  font-size: 10px;
+  font-weight: 600;
+}
+.admin-shell table td {
+  border-color: #a57bcc17;
+}
+.admin-shell table tbody tr:hover {
+  background: #b088d407;
+}
+.admin-shell .admin-search,
+.admin-shell .customer-search-form label,
+.admin-shell .admin-catalog-search {
+  background: var(--admin-input);
+  border-color: #ad83d133;
+  border-radius: 11px;
+}
+.admin-shell .admin-search:focus-within,
+.admin-shell .customer-search-form label:focus-within {
+  border-color: #bb86e270;
+  box-shadow: 0 0 0 3px #b76bea0c;
+}
+.admin-shell .field input,
+.admin-shell .field textarea,
+.admin-shell .field select,
+.admin-shell input.input,
+.admin-shell textarea.input,
+.admin-shell select.input {
+  background: var(--admin-input);
+  border-color: #ad83d133;
+  border-radius: 10px;
+}
+.admin-shell .field {
+  color: #cec0dd;
+}
+.admin-shell .field input:focus,
+.admin-shell .field textarea:focus {
+  outline-color: #b983df;
+}
+.admin-shell .admin-subtle-pill,
+.admin-shell .admin-order-tab,
+.admin-shell .admin-filter-pill {
+  border-radius: 8px;
+}
+.admin-shell .admin-package-top {
+  border-color: var(--admin-border);
+}
+.admin-shell .admin-package-card {
+  box-shadow: 0 5px 24px #0000000c;
+}
+.admin-shell .admin-package-card:hover {
+  border-color: #b887d74d;
+}
+.admin-shell .monitor-card > header {
+  color: #c9a5e5;
+}
+.admin-shell .payment-settings-toggle,
+.admin-shell .payment-settings-footer {
+  border-color: var(--admin-border);
+}
+.admin-shell .admin-servers-page > p {
+  padding: 15px 18px;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+  background: #b088d405;
+  line-height: 1.9;
+}
+.admin-shell .admin-servers-page > .grid {
+  gap: 22px;
+}
+.admin-shell .admin-servers-page article > div:first-child h2 {
+  font-size: 16px;
+}
+.admin-shell .support-ticket {
+  border-color: var(--admin-border);
+  border-radius: 11px;
+}
+.admin-shell .support-ticket.selected {
+  border-color: #ae7bda70;
+  background: #a177ce13;
+}
+.admin-shell .admin-footer {
+  color: #91829f;
+  border-color: var(--admin-border);
+}
+.admin-shell :is(a, button):focus-visible {
+  outline: 2px solid #c193e9;
+  outline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  .admin-shell .admin-page-hero {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .admin-shell .admin-page-hero .admin-heading-actions {
+    padding-left: 75px;
+  }
+}
+@media (max-width: 767px) {
+  .admin-shell .admin-main {
+    padding: 24px 18px;
+  }
+  .admin-shell .admin-page-hero,
+  .admin-shell .support-page > header,
+  .admin-shell .notifications-page > header {
+    padding: 20px;
+    border-radius: 17px;
+    gap: 18px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .admin-page-hero-identity {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .admin-page-hero-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+  .admin-page-hero-icon svg {
+    width: 20px;
+  }
+  .admin-shell .admin-page-hero h1,
+  .admin-shell .support-page > header h1,
+  .admin-shell .notifications-page > header h1 {
+    font-size: 23px;
+  }
+  .admin-shell .admin-page-hero .admin-heading-actions {
+    padding-left: 0;
+    width: 100%;
+  }
+  .admin-shell .admin-heading-actions .link-button {
+    display: inline-flex;
+  }
+  .admin-shell .admin-stat {
+    padding: 18px;
+  }
+  .admin-shell .admin-stat > strong {
+    font-size: 26px;
+  }
+  .admin-shell .admin-panel-heading,
+  .admin-shell .admin-customers > header {
+    padding: 19px;
+  }
+}
+
+.admin-catalog-select {
+  width: 220px;
+  flex-shrink: 0;
+}
+.admin-shell .admin-filter-group {
+  gap: 6px;
+}
+.admin-shell .admin-filter-group button {
+  border-radius: 8px;
+  color: #a99ab8;
+  padding: 8px 12px;
+}
+.admin-shell .admin-filter-group button.is-active {
+  background: #ad72d51b;
+  color: #dfbef6;
+}
+.admin-shell .notification-list {
+  background: transparent;
+  border: 0;
+}
+.admin-shell .notification-list article {
+  border: 1px solid var(--admin-border);
+  border-radius: 14px;
+  background: #1b1726;
+}
+.admin-shell .notification-list article.is-unread {
+  background: #251b31;
+  border-color: #ad76d944;
+}
+@media (max-width: 767px) {
+  .admin-catalog-select {
+    width: 100%;
+  }
+}
+
+.admin-shell .customer-detail-hero {
+  background:
+    radial-gradient(ellipse at 95% 0%, #a833bd18, transparent 55%),
+    linear-gradient(130deg, #30203eb5, #191321f5);
+  border-color: var(--admin-border);
+}
+.admin-shell dialog {
+  background: #191522;
+  border-color: #ab80cd35;
+}
+
+.admin-stats.admin-referral-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 767px) {
+  .admin-stats.admin-referral-stats {
+    grid-template-columns: 1fr;
+  }
+}

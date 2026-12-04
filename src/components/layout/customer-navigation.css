@@ -1,0 +1,136 @@
+.customer-page-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.customer-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  color: #d2b9eb;
+  font-size: 12px;
+  border-radius: 9px;
+  padding: 8px 10px;
+  margin-left: -10px;
+}
+.customer-back-link:hover {
+  background: #b492dd12;
+  color: #eee1fb;
+}
+.customer-back-link:focus-visible {
+  outline: 2px solid #b896e2;
+  outline-offset: 3px;
+}
+.customer-page-navigation nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a99bb9;
+  font-size: 11px;
+}
+.customer-page-navigation [aria-current] {
+  color: #d5c5e3;
+}
+.customer-shell--utility {
+  background:
+    radial-gradient(ellipse at 50% 16%, #7334a742, transparent 43%),
+    radial-gradient(ellipse at 80% 55%, #65225e20, transparent 45%), #0e0d18;
+}
+.customer-shell--utility .customer-header-wrap {
+  width: calc(100% - 48px);
+  max-width: 1180px;
+  margin: 14px auto 0;
+  border: 1px solid #9d6ad333;
+  border-radius: 18px;
+  background: #1c152bd9;
+}
+.customer-shell--utility .customer-header {
+  padding: 13px 24px;
+  gap: 18px;
+}
+.customer-shell--utility .customer-nav {
+  background: #291e3b;
+  border-color: #a476d122;
+  border-radius: 24px;
+}
+.customer-shell--utility .customer-nav a {
+  padding: 9px 13px;
+  border-radius: 20px;
+}
+.customer-shell--utility .customer-main {
+  padding-top: 44px;
+}
+.customer-shell--utility .notifications-page > header {
+  border: 1px solid #9e6cce27;
+  border-radius: 20px;
+  padding: 26px;
+  background: linear-gradient(130deg, #30203eeb, #191321f5);
+}
+.customer-shell--utility .notification-list > article {
+  background: #21192beb;
+  border-radius: 16px;
+}
+.customer-shell--utility .notification-list > article.is-unread {
+  background: linear-gradient(120deg, #39234bd9, #20192bef);
+  border-color: #b58ad54a;
+}
+.customer-shell--utility .notification-preferences {
+  background: #241c31bd;
+  border-radius: 16px;
+}
+.customer-shell--utility .notification-content > div:first-child {
+  flex-wrap: wrap;
+}
+.customer-wallet-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.customer-wallet-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  min-height: 40px;
+  border: 1px solid #b492dd26;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #d2b9eb;
+  background: #b492dd0b;
+}
+.customer-wallet-links a:hover {
+  background: #b492dd1b;
+}
+.wallet-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 6px;
+}
+@media (max-width: 760px) {
+  .customer-shell--utility .customer-header-wrap {
+    width: calc(100% - 24px);
+  }
+  .customer-shell--utility .customer-header {
+    padding: 13px 16px;
+  }
+  .customer-shell--utility .customer-main {
+    padding-top: 28px;
+  }
+  .customer-page-navigation {
+    margin-bottom: 18px;
+  }
+  .customer-page-navigation nav {
+    display: none;
+  }
+  .customer-shell--utility .notifications-page > header {
+    padding: 21px;
+  }
+  .wallet-dialog-actions > button {
+    flex: 1;
+  }
+}

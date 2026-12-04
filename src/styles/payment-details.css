@@ -1,0 +1,41 @@
+.checkout-payment-details {
+  border: 1px solid #a78bfa40;
+  border-radius: 12px;
+  padding: 17px;
+  background: #a78bfa08;
+  margin: 18px 0;
+}
+.checkout-payment-details h4 {
+  font-size: 13px;
+  font-weight: 650;
+  margin-bottom: 13px;
+}
+.checkout-payment-details dl {
+  display: grid;
+  gap: 12px;
+}
+.checkout-payment-details dl > div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.checkout-payment-details dt {
+  font-size: 11px;
+  color: #a6a1b7;
+  margin-bottom: 4px;
+}
+.checkout-payment-details dd {
+  font-size: 14px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.checkout-payment-details .payment-instructions {
+  white-space: pre-wrap;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #b6b1c7;
+  margin-top: 14px;
+  border-top: 1px solid #a78bfa26;
+  padding-top: 13px;
+}

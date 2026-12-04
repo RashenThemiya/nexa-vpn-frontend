@@ -1,0 +1,45 @@
+/* Shared action states across the customer portal and admin workspace. */
+.portal-button[data-variant='primary']:not(:disabled) {
+  background: #6d28d9;
+  border-color: #a78bfa;
+  color: #fff;
+  opacity: 1;
+  font-weight: 650;
+  box-shadow: 0 3px 12px #6d28d92b;
+}
+.portal-button[data-variant='primary']:hover:not(:disabled) {
+  background: #5b21b6;
+  border-color: #c4b5fd;
+}
+.portal-button[data-variant='secondary']:not(:disabled) {
+  background: #252a3c;
+  border-color: #64708b;
+  color: #f1f5ff;
+  opacity: 1;
+}
+.portal-button[data-variant='secondary']:hover:not(:disabled) {
+  background: #343b52;
+  border-color: #a78bfa;
+}
+.portal-button[data-variant='danger']:not(:disabled) {
+  background: #451c2b;
+  border-color: #c65b78;
+  color: #ffe1e9;
+  opacity: 1;
+}
+.portal-button[data-variant='danger']:hover:not(:disabled) {
+  background: #60263b;
+  border-color: #fb91ad;
+}
+.portal-button[data-variant]:disabled {
+  background: #292e3b;
+  border-color: #42495a;
+  color: #929aad;
+  box-shadow: none;
+  opacity: 1;
+  cursor: not-allowed;
+}
+.portal-button[data-variant]:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 3px;
+}

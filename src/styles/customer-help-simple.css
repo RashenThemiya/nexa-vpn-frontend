@@ -1,0 +1,39 @@
+.customer-help-simple {
+  max-width: 700px;
+}
+.customer-help-simple > ol {
+  display: grid;
+  gap: 20px;
+  counter-reset: step;
+}
+.customer-help-simple li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #303749;
+}
+.customer-help-simple li::before {
+  counter-increment: step;
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  background: #9278b51b;
+  border: 1px solid #8a72a52b;
+  border-radius: 6px;
+  color: #bba4d5;
+  font-size: 12px;
+}
+.customer-help-simple h2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+.customer-help-simple p {
+  color: #909db5;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 8px;
+}

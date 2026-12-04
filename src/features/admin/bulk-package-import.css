@@ -1,0 +1,88 @@
+.bulk-package-modal {
+  max-width: 900px;
+}
+.bulk-package-source {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bulk-package-source > :first-child {
+  flex: 1;
+  min-width: 200px;
+}
+.bulk-package-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #a78bfa26;
+}
+.bulk-package-section h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+.bulk-package-section p {
+  font-size: 12px;
+  color: #a2aec5;
+  margin: 8px 0 14px;
+  line-height: 1.7;
+}
+.bulk-tier-head,
+.bulk-tier-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 90px;
+  gap: 10px;
+  margin: 10px 0;
+}
+.bulk-tier-head {
+  font-size: 11px;
+  color: #a2aec5;
+}
+.bulk-package-row {
+  padding: 18px;
+  margin-top: 12px;
+  border: 1px solid #a78bfa26;
+  background: #a78bfa06;
+  border-radius: 12px;
+}
+.bulk-package-row label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.bulk-package-row input[type='checkbox'] {
+  accent-color: #8b5cf6;
+  width: 17px;
+  height: 17px;
+}
+.bulk-package-row strong {
+  font-size: 13px;
+}
+.bulk-package-row small {
+  display: block;
+  margin-top: 6px;
+  color: #9ca9c0;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.bulk-package-footer {
+  position: sticky;
+  bottom: -24px;
+  background: #191b2b;
+  padding: 18px 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  border-top: 1px solid #a78bfa26;
+  margin-top: 20px;
+}
+@media (max-width: 540px) {
+  .bulk-tier-head,
+  .bulk-tier-row {
+    gap: 5px;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) 65px;
+  }
+  .bulk-tier-row .input {
+    padding: 8px;
+  }
+}
