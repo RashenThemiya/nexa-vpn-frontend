@@ -24,6 +24,8 @@ jobs:
         env:
           VITE_API_ORIGIN: https://goinghere.work.gd
         run: npm run build
+      - name: Add client-side route fallback
+        run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
@@ -41,5 +43,6 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
 
 
